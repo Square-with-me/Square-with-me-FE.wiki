@@ -1,7 +1,7 @@
 ### 🟪 WITH ME (네모위드미) 소개
-<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EA%B0%84"> ⏰ 프로젝트 기간 </a> </br>
-<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D"> 🛠 기술스택 </a>
-<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0"> 🧑‍🔧 프로젝트 구조 </a>
+<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EA%B0%84"> ⏰ 프로젝트 기간 </a> <br/>
+<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D"> 🛠 기술스택 </a> <br/>
+<a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0"> 🧑‍🔧 프로젝트 구조 </a> <br/>
 <a href="https://github.com/Square-with-me/Square-with-me-FE/wiki#-with-me-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C"> 🟪 WITH ME 팀원 소개 </a>
 
 ### 👩‍💻 FE 기술적 도전 및 트러블 슈팅 🔥

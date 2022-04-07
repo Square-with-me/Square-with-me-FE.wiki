@@ -19,3 +19,5 @@
 ### 📢 사용자 반응 및 개선사항
 <a href="https://github.com/Square-with-me/Square-with-me-FE/wiki/%F0%9F%93%A2-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B0%98%EC%9D%91-%EB%B0%8F-%EA%B0%9C%EC%84%A0%EC%82%AC%ED%95%AD#1-%ED%83%80%EC%9D%B4%EB%A8%B8-%EA%B4%80%EB%A0%A8-"> ⏱ 타이머 관련 </a> <br/>
 <a href="https://github.com/Square-with-me/Square-with-me-FE/wiki/%F0%9F%93%A2-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B0%98%EC%9D%91-%EB%B0%8F-%EA%B0%9C%EC%84%A0%EC%82%AC%ED%95%AD#2-%EA%B2%80%EC%83%89-%EA%B4%80%EB%A0%A8-"> 🔎 검색 관련 </a>
+
+### <a href="https://github.com/Square-with-me/Square-with-me-FE/wiki/%F0%9F%93%96-%ED%9A%8C%EA%B3%A0"> 📖 회고 </a>
